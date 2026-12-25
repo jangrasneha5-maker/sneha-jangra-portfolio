@@ -5,7 +5,7 @@ export const profile = {
   intro:
     "Second-year Computer Science student at BML Munjal University and Full Stack Developer Intern at InternMo. I'm interested in software engineering, web application development, and building practical projects.",
   location: 'Gurugram, Haryana',
-  email: 'sneha.jangra.25cse@bmu.edu.in',
+  email: 'jangrasneha5@gmail.com',
   languagesSpoken: 'English, Hindi',
   education: {
     university: 'BML Munjal University',
