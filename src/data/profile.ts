@@ -25,7 +25,6 @@ export const profile = {
     leetcodeHandle: 'jangra_sneha_09',
   },
   resume: {
-    // Flip to `true` after copying your PDF file into public/resume/Sneha-Jangra-Resume.pdf
     hasResumePdf: true,
     pdfPath: '/resume/Sneha-Jangra-Resume.pdf',
     fileName: 'Sneha-Jangra-Resume.pdf',

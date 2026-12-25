@@ -6,7 +6,7 @@ interface ProjectPosterProps {
   index?: string;
 }
 
-// Soft, calming color-block covers with shapes strictly in the upper-right for clean text contrast.
+
 export function ProjectPoster({ variant, title, index = '' }: ProjectPosterProps) {
   return (
     <div className={`project-cover project-cover--${variant}`} aria-hidden="true">
