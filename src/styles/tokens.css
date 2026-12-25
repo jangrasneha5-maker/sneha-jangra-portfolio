@@ -1,0 +1,47 @@
+:root {
+  /* Calming Editorial Palette — muted linen, slate blue, dusty clay, soft sage */
+  --ivory: #f6f3ee;
+  --ivory-warm: #ece7df;
+  --paper: #fcfbf8;
+
+  /* Muted Brand Accents (zero neon / zero electric saturation) */
+  --slate: #3f5678;
+  --slate-deep: #314460;
+  --slate-soft: #e7ecf2;
+
+  --clay: #c88f7a;
+  --clay-deep: #b07460;
+  --clay-soft: #f3e6e0;
+
+  --sage: #7f9a82;
+  --sage-deep: #647e67;
+  --sage-soft: #e6eee7;
+
+  /* Warm Charcoal Ink */
+  --ink: #23262e;
+  --ink-muted: #555b68;
+  --ink-subtle: #737987;
+  --rule: rgba(35, 38, 46, 0.11);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --container-max: 1120px;
+  --container-pad: clamp(1.35rem, 4.5vw, 3rem);
+  --nav-height: 76px;
+  --section-space: clamp(4.25rem, 8vw, 6.75rem);
+
+  /* Soft Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fast: 180ms var(--ease);
+  --base: 320ms var(--ease);
+}
